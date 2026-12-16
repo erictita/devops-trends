@@ -2,9 +2,9 @@ pipeline {
 agent any
 environment {
 // Tomcat private IP (deploys)
-TOMCAT_URL = 'http://172.31.40.86:8080'
+TOMCAT_URL = 'http://172.31.34.58:8080'
 // Tomcat Elastic IP (browsing)
-TOMCAT_PUBLIC_URL = 'http://13.63.65.153:8080'
+TOMCAT_PUBLIC_URL = 'http://16.192.92.40:8080'
 // Tomcat application path
 CONTEXT_PATH = '/devops-trends'
 }
